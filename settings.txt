@@ -1,0 +1,4 @@
+root: C:\Users\sudhe\OneDrive\Pictures\Desktop\atlezai\Altezzai 
+path: C:\Program Files\nodejs 
+arch: 64 
+proxy: none

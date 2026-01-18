@@ -1,0 +1,109 @@
+
+
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+
+.nav-link {
+  padding: 8px 12px;
+  font-weight: 500;
+}
+
+.dropdown-item {
+  padding: 10px 16px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.dropdown-item:hover {
+  background-color: #f3f4f6;
+}
+
+.nav-dropdown-item:hover {
+  background-color: transparent;
+  color: #0ea5e9;
+}
+
+
+
+
+
+/* ===== HERO IMAGE STACK EFFECT ===== */
+
+.hero-images {
+  position: relative;
+  width: 520px;
+  height: 360px;
+}
+
+.hero-img {
+  position: absolute;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  transition: transform 0.4s ease, z-index 0.2s ease;
+}
+
+/* Main image on top initially */
+.main-img {
+  z-index: 2;
+  transform: translate(0, 0);
+}
+
+/* Hover image slightly behind */
+.hover-img {
+  z-index: 1;
+  transform: translate(40px, 40px);
+}
+
+/* On hover → swap layers */
+.hero-images:hover .main-img {
+  z-index: 1;
+  transform: translate(-20px, -20px);
+}
+
+.hero-images:hover .hover-img {
+  z-index: 3;
+  transform: translate(0, 0);
+}
+
+/* ===== HERO BUTTONS ===== */
+
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.btn-outline {
+  padding: 12px 24px;
+  border: 2px solid #2c9cad;
+  background: transparent;
+  color: #2c9cad;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-filled {
+  padding: 12px 24px;
+  background: #2c9cad;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-outline:hover {
+  background: #2c9cad;
+  color: white;
+}
+
+.btn-filled:hover {
+  background: #238392;
+}
